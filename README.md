@@ -1,157 +1,128 @@
-# 🎓 Uniview — Full Stack Feedback & Analytics Platform for Universities
+# 🎓 Uniview — Full Stack University Feedback & Analytics Platform
 
-Uniview is a full-stack MERN application designed to bridge the communication gap between students and university management through a transparent, secure, and data-driven feedback ecosystem.
+Uniview is a full-stack MERN application that enables universities to collect anonymous student feedback, manage complaints, conduct polls, and analyze institutional trends through an interactive analytics dashboard.
 
-Traditional feedback systems often suffer from low participation, lack of anonymity, and limited visibility into institutional concerns. Uniview addresses these challenges by providing a centralized platform for anonymous feedback collection, complaint management, polling, and real-time analytics that empower institutions to make informed decisions.
-
----
-
-## ✨ FEATURES
-
-- 🔒 Anonymous complaint & feedback submission
-- 👥 Role-based authentication (Student & Admin)
-- 📊 Interactive analytics dashboard with real-time insights
-- 📈 Feedback polls with aggregated statistics
-- 👍 Upvote and community engagement system
-- 💬 Commenting on complaints
-- ✅ Complaint status tracking (Pending, In Progress, Resolved)
-- 🛡️ Centralized moderation and management panel
-- 📱 Fully responsive design for desktop, tablet, and mobile devices
+The platform promotes transparent communication between students and university management while maintaining user privacy through anonymous submissions and role-based access control.
 
 ---
 
-## 🏗️ TECH STACK
+# 🌐 Live Demo
 
-### 💻 Frontend
+**Frontend:** https://YOUR-VERCEL-URL.vercel.app
+
+**Backend API:** https://uniview-backend.onrender.com
+
+**Database:** MongoDB Atlas (Cloud Hosted)
+
+---
+
+# ✨ Features
+
+## 👨‍🎓 Student Portal
+
+- Secure student registration & login
+- Submit anonymous complaints and feedback
+- Participate in feedback polls
+- Upvote existing complaints
+- Comment on complaints
+- Track complaint resolution status
+
+## 👨‍💼 Admin Portal
+
+- Manage student complaints
+- Update complaint status
+- Moderate feedback
+- View platform analytics
+- Monitor user activity
+
+## 📊 Analytics Dashboard
+
+- Feedback category distribution
+- Complaint resolution statistics
+- Poll participation analytics
+- User engagement insights
+- Administrative overview
+
+---
+
+# 🏗️ Tech Stack
+
+## Frontend
 
 - React 19
 - Vite
-- React Router v6
-- Recharts
+- React Router
 - Axios
+- Recharts
 - React Toastify
-- Custom CSS
+- CSS
 
-### ⚙️ Backend
+## Backend
 
 - Node.js
 - Express.js
-- RESTful API Architecture
-- MongoDB
-- Mongoose ODM
-- JSON Web Tokens (JWT)
-- Authentication & Authorization Middleware
+- MongoDB Atlas
+- Mongoose
+- JWT Authentication
+- REST APIs
 
-### 🛠️ Development Tools
+## Deployment
+
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas (Cloud-hosted NoSQL Database)
+
+The application is fully deployed with the frontend hosted on Vercel, the Express backend deployed on Render, and all application data securely stored in MongoDB Atlas.
+
+## Development Tools
 
 - Git
 - GitHub
-- ESLint
 - Nodemon
+- ESLint
 
 ---
 
-## 📊 CORE MODULES
+# 🔒 Security
 
-### 👨‍🎓 Student Portal
-
-- Register & Login
-- Submit Anonymous Feedback
-- Create & Participate in Feedback Polls
-- Track Complaint Status
-- Upvote & Comment on Existing Issues
-
-### 👨‍💼 Admin Portal
-
-- Manage Feedback & Complaints
-- Moderate User Reports
-- Resolve & Update Complaint Status
-- Monitor User Activity
-- Interactive Analytics Dashboard
-
----
-
-## 📈 ANALYTICS
-
-Uniview transforms raw feedback into meaningful insights through interactive visualizations, including:
-
-- Feedback category distribution
-- Poll participation statistics
-- Complaint resolution trends
-- User engagement metrics
-- Administrative overview dashboard
-
----
-
-## 🔐 SECURITY
-
-- JWT-based Authentication
+- JWT Authentication
 - Protected API Routes
-- Role-Based Access Control
-- Secure Password Handling
-- Environment Variable Configuration
+- Role-Based Authorization
+- Environment Variables
+- Secure Password Storage
 
 ---
 
-## 📱 RESPONSIVE DESIGN
+# 📱 Responsive Design
 
-The application is fully optimized for:
+Optimized for:
 
-- 💻 Desktop
-- 📱 Mobile
-- 📟 Tablet
-
-ensuring a seamless user experience across all screen sizes.
+- Desktop
+- Tablet
+- Mobile
 
 ---
 
-## 🚀 GETTING STARTED
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/PeterSingh12/Uniview.git
-cd Uniview
-```
-
-### Backend Setup
-
-```bash
-cd backend
-npm install
-npm run dev
-```
-
-### Frontend Setup
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
----
-
-## 📁 PROJECT STRUCTURE
+# 📂 Project Structure
 
 ```
 Uniview
 │
 ├── backend
+│   ├── middleware
 │   ├── models
 │   ├── routes
-│   ├── middleware
 │   ├── server.js
 │   └── package.json
 │
 ├── frontend
 │   ├── public
 │   ├── src
+│   │   ├── api
 │   │   ├── assets
 │   │   ├── components
 │   │   ├── context
-│   │   ├── pages
-│   │   └── api
+│   │   └── pages
 │   └── package.json
 │
 └── README.md
@@ -159,24 +130,90 @@ Uniview
 
 ---
 
-## 🚀 FUTURE ENHANCEMENTS
+# 🚀 Getting Started
 
-- 🤖 AI-powered feedback summarization
-- 😊 Sentiment analysis
-- 📧 Email notifications
-- 🔔 Real-time notifications
-- 🏫 Department-wise analytics
-- 📄 Export reports as PDF/Excel
-- ☁️ Cloud deployment
+## Clone the Repository
 
----
-
-## 🎯 PROJECT VISION
-
-Uniview is more than just a feedback collection system—it's a platform that transforms student voices into actionable insights.
-
-By combining anonymity, transparency, and analytics, Uniview empowers educational institutions to identify challenges, monitor trends, and make data-driven decisions that enhance the overall student experience.
+```bash
+git clone https://github.com/PeterSingh12/Uniview.git
+cd Uniview
+```
 
 ---
 
-⭐ If you found this project interesting, consider giving it a Star!
+## Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside the `backend` folder:
+
+```env
+MONGO_URL=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+PORT=5000
+```
+
+Run the backend:
+
+```bash
+npm start
+```
+
+---
+
+## Frontend Setup
+
+```bash
+cd frontend
+npm install
+```
+
+Create a `.env` file inside the `frontend` folder:
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+Run the frontend:
+
+```bash
+npm run dev
+```
+
+---
+
+# 📈 Core Functionalities
+
+- Anonymous feedback submission
+- Complaint management
+- Community voting system
+- Poll creation & participation
+- Interactive analytics dashboard
+- Complaint status tracking
+- Role-based authentication
+- Responsive user interface
+
+---
+
+# 🚀 Future Enhancements
+
+- AI-powered feedback summarization
+- Sentiment analysis
+- Email notifications
+- Real-time notifications
+- Department-wise analytics
+- Export reports as PDF/Excel
+- Mobile application
+
+---
+
+# 📄 License
+
+This project is developed for educational and academic purposes.
+
+---
+
+## ⭐ If you found this project helpful, consider giving it a star!
