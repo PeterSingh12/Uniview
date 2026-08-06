@@ -8,7 +8,7 @@ The platform promotes transparent communication between students and university 
 
 # 🌐 Live Demo
 
-**Frontend:** https://YOUR-VERCEL-URL.vercel.app
+**Frontend:** https://uniview-sigma.vercel.app
 
 **Backend API:** https://uniview-backend.onrender.com
 
